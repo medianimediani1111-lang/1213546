@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cherrytree>
+  <bookmarks list=""/>
+  <node unique_id="1" master_id="0" name="?" prog_lang="sh" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1778773926" ts_lastsave="1778773930">
+    <rich_text>&lt;!DOCTYPE html&gt;
+&lt;html lang="ar" dir="rtl"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;HADI STORE - عرض خاص&lt;/title&gt;
+    &lt;style&gt;
+        /* التنسيق المستوحى من الصورة (Dark &amp; Tech Style) */
+        :root {
+            --neon-gold: #d4af37;
+            --tech-gray: #2d2d2d;
+            --dark-bg: #0f0f0f;
+            --panel-bg: #1a1a1a;
+            --text-gray: #cccccc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark-bg);
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* حاوية العرض الخاص */
+        .promo-container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 2px solid var(--tech-gray);
+            background: linear-gradient(145deg, #1a1a1a, #0a0a0a);
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.1);
+        }
+
+        .header-section {
+            text-align: center;
+            border-bottom: 2px solid var(--neon-gold);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .logo-box {
+            font-size: 35px;
+            color: var(--neon-gold);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* قائمة المميزات المذكورة في الصورة */
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .feature-item {
+            background: var(--panel-bg);
+            padding: 15px;
+            border-right: 4px solid var(--neon-gold);
+            border-radius: 5px;
+        }
+
+        .feature-item span {
+            color: var(--neon-gold);
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        /* نظام الشحن والولايات */
+        .shipping-section {
+            margin-top: 30px;
+            background: #252525;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            background: var(--dark-bg);
+            color: white;
+            border: 1px solid var(--neon-gold);
+            margin-top: 10px;
+        }
+
+        /* السعر */
+        .price-footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(212, 175, 55, 0.05);
+            border-radius: 10px;
+        }
+
+        .price-text {
+            font-size: 50px;
+            color: var(--neon-gold);
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+        }
+
+        .btn-buy {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 40px;
+            background-color: var(--neon-gold);
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+
+        .btn-buy:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px var(--neon-gold);
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;div class="promo-container"&gt;
+    &lt;div class="header-section"&gt;
+        &lt;div class="logo-box"&gt;HADI STORE&lt;/div&gt;
+        &lt;h2&gt;عرض خاص: متجر تجاري متكامل&lt;/h2&gt;
+    &lt;/div&gt;
+
+    &lt;div class="features-grid"&gt;
+        &lt;div class="feature-item"&gt;
+            &lt;span&gt;نظام البلاغات:&lt;/span&gt;
+            لوحة تحكم مخصصة لاستقبال ومراجعة بلاغات الزبائن.
+        &lt;/div&gt;
+        &lt;div class="feature-item"&gt;
+            &lt;span&gt;عربة تسوق ذكية:&lt;/span&gt;
+            تجمع فيها كل المنتجات وتطلبها دفعة واحدة.
+        &lt;/div&gt;
+        &lt;div class="feature-item"&gt;
+            &lt;span&gt;تعديل الألوان:&lt;/span&gt;
+            تحكم كامل في لون وديكور الموقع حسب ذوقك.
+        &lt;/div&gt;
+        &lt;div class="feature-item"&gt;
+            &lt;span&gt;إشعارات البريد:&lt;/span&gt;
+            يصلك إيميل فوري عند قيام أي شخص بطلب شراء.
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="shipping-section"&gt;
+        &lt;h3&gt;نظام الشحن التلقائي&lt;/h3&gt;
+        &lt;p&gt;اختر الولاية لتحديد سعر الشحن تلقائياً:&lt;/p&gt;
+        &lt;select id="wilaya-select"&gt;
+            &lt;option value="0"&gt;اختر الولاية...&lt;/option&gt;
+            &lt;option value="500"&gt;الجزائر العاصمة - 500 DA&lt;/option&gt;
+            &lt;option value="800"&gt;وهران - 800 DA&lt;/option&gt;
+            &lt;option value="1200"&gt;تمنراست - 1200 DA&lt;/option&gt;
+            &lt;!-- يمكنك إضافة باقي الولايات هنا --&gt;
+        &lt;/select&gt;
+    &lt;/div&gt;
+
+    &lt;div class="price-footer"&gt;
+        &lt;h3&gt;كل هذا بـ:&lt;/h3&gt;
+        &lt;div class="price-text"&gt;30000 DA&lt;/div&gt;
+        &lt;a href="#" class="btn-buy"&gt;اطلب الآن&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</rich_text>
+  </node>
+</cherrytree>
